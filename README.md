@@ -1,6 +1,6 @@
-# George_SOL — Moderator Portfolio
+# Negen_9 — Moderator Portfolio
 
-Portfolio CV website for **George_SOL**, a Community Moderator for Discord & Telegram
+Portfolio CV website for **Negen_9**, a Community Moderator for Discord & Telegram
 in crypto and forex communities.
 
 - 3+ years of moderation experience
